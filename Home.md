@@ -27,3 +27,8 @@
 | Ik begrijp het verschil tussen [client-side JavaScript](https://github.com/julesbruins/the-web-is-for-everyone-interactive-functionality/blob/main/public/scripteen.js) en [server-side JavaScript](https://github.com/julesbruins/the-web-is-for-everyone-interactive-functionality/blob/main/server.js) en wanneer ik welke het handigst in kan zetten | 2 |
 | Ik kan formulierdata die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina | 1 |
 | Ik kan formulierdata die is ge-POST door middel van een [POST](https://github.com/julesbruins/the-web-is-for-everyone-interactive-functionality/blob/18b8243b8bcf82bca4d4ffce4346ca705012dff9/server.js#L86-L101) of PATCH HTTP request opslaan in de REST API | 2 |
+
+
+
+## evaluatie (sprint 10)
+Ik merk dat ik afgelopen sprint niet erg veel meer aan bovenstaande punten heb gewerkt. Wel moest ik voor een wijziging op de site weer terug de server doorpluizen waardoor je onbewust misschien toch de code weer wat herhaald hebt.
